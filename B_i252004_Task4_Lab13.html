@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Records</title>
+    <style>
+        button {
+            background-color: white;
+            color: #A01717;
+            border: 2px solid #A01717;
+            padding: 12px 24px;
+            font-size: 16px;
+            cursor: pointer;
+            margin: 5px;
+        }
+        
+        button:hover {
+            background-color: #A01717;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+    <h1 style="text-align: center; color: #a01717;">Student Information Table</h1>
+    
+    <table style="border: 2px; margin: 20px auto;">
+        <tr>
+            <th style="background-color: #A01717; color: white; padding: 12px; border: 1px; font-size: 16px;">Student ID</th>
+            <th style="background-color: #A01717; color: white; padding: 12px; border: 1px; font-size: 16px;">Name</th>
+            <th style="background-color: #A01717; color: white; padding: 12px; border: 1px; font-size: 16px;">Age</th>
+            <th style="background-color: #A01717; color: white; padding: 12px; border: 1px; font-size: 16px;">Gender</th>
+            <th style="background-color: #A01717; color: white; padding: 12px; border: 1px; font-size: 16px;">Marks</th>
+            <th style="background-color: #A01717; color: white; padding: 12px; border: 1px; font-size: 16px;">City</th>
+        </tr>
+        <tr>
+            <td style="background-color: #D68080; padding: 10px; border: 1px; text-align: center;"><b>101</b></td>
+            <td style="background-color: #D68080; padding: 10px; border: 1px; text-align: center;">Ali Ahmed</td>
+            <td style="background-color: #D68080; padding: 10px; border: 1px; text-align: center;">20</td>
+            <td style="background-color: #D68080; padding: 10px; border: 1px; text-align: center;">Male</td>
+            <td style="background-color: #D68080; padding: 10px; border: 1px; text-align: center;">85</td>
+            <td style="background-color: #D68080; padding: 10px; border: 1px; text-align: center;">Lahore</td>
+        </tr>
+        <tr>
+            <td style="background-color: #D68080; padding: 10px; border: 1px; text-align: center;"><b>102</b></td>
+            <td style="background-color: #D68080; padding: 10px; border: 1px; text-align: center;">Fatima Khan</td>
+            <td style="background-color: #D68080; padding: 10px; border: 1px; text-align: center;">19</td>
+            <td style="background-color: #D68080; padding: 10px; border: 1px; text-align: center;">Female</td>
+            <td style="background-color: #D68080; padding: 10px; border: 1px; text-align: center;">92</td>
+            <td style="background-color: #D68080; padding: 10px; border: 1px; text-align: center;">Karachi</td>
+        </tr>
+        <tr>
+            <td style="background-color: #D68080; padding: 10px; border: 1px; text-align: center;"><b>103</b></td>
+            <td style="background-color: #D68080; padding: 10px; border: 1px; text-align: center;">Hassan Ali</td>
+            <td style="background-color: #D68080; padding: 10px; border: 1px; text-align: center;">21</td>
+            <td style="background-color: #D68080; padding: 10px; border: 1px; text-align: center;">Male</td>
+            <td style="background-color: #D68080; padding: 10px; border: 1px; text-align: center;">78</td>
+            <td style="background-color: #D68080; padding: 10px; border: 1px; text-align: center;">Islamabad</td>
+        </tr>
+        <tr>
+            <td style="background-color: #D68080; padding: 10px; border: 1px; text-align: center;"><b>104</b></td>
+            <td style="background-color: #D68080; padding: 10px; border: 1px; text-align: center;">Ayesha Malik</td>
+            <td style="background-color: #D68080; padding: 10px; border: 1px; text-align: center;">20</td>
+            <td style="background-color: #D68080; padding: 10px; border: 1px; text-align: center;">Female</td>
+            <td style="background-color: #D68080; padding: 10px; border: 1px; text-align: center;">88</td>
+            <td style="background-color: #D68080; padding: 10px; border: 1px; text-align: center;">Faisalabad</td>
+        </tr>
+        <tr>
+            <td style="background-color: #D68080; padding: 10px; border: 1px; text-align: center;"><b>105</b></td>
+            <td style="background-color: #D68080; padding: 10px; border: 1px; text-align: center;">Usman Tariq</td>
+            <td style="background-color: #D68080; padding: 10px; border: 1px; text-align: center;">22</td>
+            <td style="background-color: #D68080; padding: 10px; border: 1px; text-align: center;">Male</td>
+            <td style="background-color: #D68080; padding: 10px; border: 1px; text-align: center;">95</td>
+            <td style="background-color: #D68080; padding: 10px; border: 1px; text-align: center;">Multan</td>
+        </tr>
+    </table>
+
+    <div style="text-align: center; margin-top: 30px;">
+        <button onclick="showStudentInfo()">Show Student Info</button>
+        <button onclick="showLabInfo()">Show Lab Info</button>
+        <button onclick="showCustomAlert()">Greet Me</button>
+    </div>
+
+    <script>
+        function showStudentInfo() 
+        {
+            console.log("Student Information");
+            window.alert("This webpage displays student records in an HTML table.");
+        }
+
+        function showLabInfo() 
+        {
+            console.log("Lab Information");
+            window.alert("Lab 13 covers HTML, CSS, and a basic introduction to JavaScript.");
+        }
+
+        function showCustomAlert() 
+        {
+            console.log("Greeting");
+            window.alert("Hi! Minal");
+        }
+    </script>
+</body>
+</html>
